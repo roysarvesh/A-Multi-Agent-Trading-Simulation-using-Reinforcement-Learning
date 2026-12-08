@@ -86,7 +86,7 @@ ctx = Ctx(symbol=symbol, md=md, feats=feats, splits={"Train": train, "Validation
           models_token=models_token(mgr), freq="D" if ASSETS.get(symbol, {}).get("type") == "crypto" or symbol.endswith("-USD") else "B")
 
 if "SIMULATED" in md.source:
-    banner("You are using SYNTHETIC simulated prices - not market data. Results are for software demonstration only.", simulated=True)
+    banner("You are using SYNTHETIC simulated prices - not market data. Results are for software demonstration only.", simulated=True)	
 if eval_name == "Train":
     st.warning("Evaluating on the TRAIN split is in-sample for trained agents; results are optimistic.")
 

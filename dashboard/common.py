@@ -28,7 +28,9 @@ AGENT_COLORS = {"conservative": "#4cc9f0", "aggressive": "#ff4d6d", "momentum": 
 THEME_CSS = """
 <style>
 .stApp {background:#0b0f14;}
-.block-container {padding-top:1.2rem; max-width:1500px;}
+.block-container {padding-top:4.5rem !important; max-width:1500px;}
+[data-testid="stHeader"] {background:#0b0f14; z-index:1;}
+.banner {position:relative; z-index:2;}
 [data-testid="stMetric"] {background:#111821; border:1px solid #1d2733; border-radius:10px; padding:10px 14px;}
 [data-testid="stMetricLabel"] {color:#8a99ab;}
 .banner {border-left:4px solid #ffd166; background:#161d27; padding:8px 14px; border-radius:6px; margin-bottom:10px; color:#d9e2ec;}
