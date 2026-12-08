@@ -1,18 +1,16 @@
-streamlit
-plotly
-pandas
-numpy
-matplotlib
-seaborn
-yfinance
-ta
-scikit-learn
-gymnasium
-pettingzoo
-stable-baselines3
-torch
-openpyxl
-xlrd
-xlsxwriter
-websocket-client
-asyncio
+# Core (required for the engine, backtester, risk, data and tests)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+openpyxl>=3.1          # Excel export
+
+# Dashboard
+streamlit>=1.40
+plotly>=5.20
+yfinance>=0.2.40       # Yahoo Finance data (optional if you use CSV / synthetic providers)
+
+# Reinforcement learning + forecasting (needed only for training / LSTM)
+torch>=2.1
+gymnasium>=0.29
+stable-baselines3>=2.3
+pettingzoo>=1.24       # optional: MultiAgentTradingEnv parallel API
